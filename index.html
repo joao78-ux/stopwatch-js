@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+    <title>stopwatch</title>
+</head>
+
+<body>
+    <main class="Stopwatch-container">
+
+        <header>
+            <h1>CRONÔMETRO DIGITAL</h1>
+        </header>
+
+        <section class="Stopwatch">
+            <p id="starting-number">"00:00:00"</p>
+        </section>
+
+        <section class="control">
+            <button onclick="start()" class="btn">Start</button>
+            <button onclick="pause()" class="btn" id="button-pause">Stop</button>
+            <button onclick="reset()" class="btn" id="button-reset">Reset</button>
+        </section>
+    </main>
+</body>
+<script src="script.js"></script>
+
+</html>
